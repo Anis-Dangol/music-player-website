@@ -1,0 +1,72 @@
+import { useState } from "react";
+
+const songs = [
+  {
+    id: 1,
+    title: "A COLD PLAY",
+    artist: "The Kid Laroi",
+    url: "/public/songs/A COLD PLAY.m4a",
+    duration: "2:59",
+  },
+  {
+    id: 2,
+    title: "Sailor Song (Lyrics)",
+    artist: "Gigi Perez",
+    url: "/public/songs/Gigi Perez - Sailor Song (Lyrics).m4a",
+    duration: "3:29",
+  },
+  {
+    id: 3,
+    title: "EYES CLOSED (OFFICIAL MV)",
+    artist: "JISOO X ZAYN",
+    url: "/public/songs/JISOO X ZAYN - EYES CLOSED (OFFICIAL MV).m4a",
+    duration: "3:11",
+  },
+  {
+    id: 4,
+    title: "Love U Like That [Official Video]",
+    artist: "Lauv",
+    url: "/public/songs/Lauv - Love U Like That [Official Video].m4a",
+    duration: "3:32",
+  },
+  {
+    id: 5,
+    title: "On My Mind (Lyrics)",
+    artist: "Maximillian",
+    url: "/public/songs/Maximillian - On My Mind (Lyrics).m4a",
+    duration: "2:54",
+  },
+  {
+    id: 6,
+    title: "Drive Me Crazy (Visualizer)",
+    artist: "Myles Lloyd",
+    url: "/public/songs/Myles Lloyd - Drive Me Crazy (Visualizer).m4a",
+    duration: "2:42",
+  },
+  {
+    id: 7,
+    title: "Teenage Dream (Lyric Video)",
+    artist: "Stephen Dawes",
+    url: "/public/songs/Stephen Dawes - Teenage Dream (Lyric Video).m4a",
+    duration: "3:00",
+  },
+  {
+    id: 8,
+    title: "whoa (mind in awe) (Audio)",
+    artist: "XXXTENTACION",
+    url: "/public/songs/XXXTENTACION - whoa (mind in awe) (Audio).m4a",
+    duration: "2:37",
+  },
+];
+export const useMusic = () => {
+  const [allSongs, setAllSongs] = useState(songs);
+  const [currentTrack, setCurrentTrack] = useState(null);
+  const [currentTrackIndex, setCurrentTrackIndex] = useState(0);
+
+  const handlePlaySong = (song, index) => {
+    setCurrentTrack(song);
+    setCurrentTrackIndex(index);
+  };
+
+  return { allSongs, handlePlaySong, currentTrackIndex };
+};
