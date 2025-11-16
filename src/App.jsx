@@ -4,13 +4,14 @@ import { BrowserRouter, Routes, Route } from "react-router";
 import { AllSong } from "./components/AllSong";
 import { Playlists } from "./components/Playlists";
 import { MusicProvider } from "./contexts/MusicContext";
+import { Navbar } from "./components/Navbar";
 
 const App = () => {
   return (
     <BrowserRouter>
       <MusicProvider>
         <div className="app">
-          {/* <Navbar /> */}
+          <Navbar />
           <main className="app-main">
             <div className="player-section">
               <MusicPlayer />
