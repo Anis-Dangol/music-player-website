@@ -1,16 +1,33 @@
-# React + Vite
+# Music Player Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project demonstrates a simple audio player UI, playlist management, and a small songs library using React context for state management and tells about the local and global storage.
 
-Currently, two official plugins are available:
+**Demo:** https://musicplayer54321.netlify.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+**Tech stack:** React, vite, CSS
 
-## React Compiler
+## Overview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+This repository contains a small music player UI built with React and Vite. It includes a song library, a central `MusicContext` provider for app state (current track, playlists, playback state), and components for browsing songs, creating and managing playlists, and controlling playback.
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Play/pause, next/previous track navigation.
+- Volume control and basic time/duration display.
+- Create, view, and delete playlists.
+- Add songs from the library to playlists.
+
+## Getting Started
+
+```powershell
+npm install
+npm run dev
+```
+
+Open the URL shown by Vite (typically `http://localhost:5173`) in your browser.
+
+Build for production:
+
+```powershell
+npm run build
+```
